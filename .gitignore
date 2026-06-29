@@ -1,0 +1,43 @@
+# ───────────────────────── Manzili monorepo .gitignore ─────────────────────────
+
+# ===== Secrets / local config (NEVER commit) =====
+env backend.txt
+env frontend.txt
+**/.env
+**/.env.local
+**/.env.*.local
+**/appsettings.Development.json
+**/appsettings.*.local.json
+
+# Local agent / editor workspace config (not for the public repo)
+.claude/
+
+# ===== .NET backend (backend-dotnet/) =====
+[Bb]in/
+[Oo]bj/
+*.user
+.vs/
+*.suo
+artifacts/
+
+# ===== Next.js frontend (frontend/Manzili/) =====
+node_modules/
+.next/
+out/
+build/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# ===== Logs / OS / editor =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# ===== Misc backups =====
+*.zip
+legacy-backend/
